@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Prism Camera",
+    "slug": "prism-camera",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFF6E8",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "อนุญาตให้ Prism Camera ใช้กล้องเพื่อถ่ายรูป"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "อนุญาตให้ Prism Camera เข้าถึงคลังภาพ",
+          "savePhotosPermission": "อนุญาตให้ Prism Camera บันทึกรูปลงในคลังภาพ",
+          "granularPermissions": ["photo"]
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF6E8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
